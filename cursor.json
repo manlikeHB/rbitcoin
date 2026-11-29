@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 4985,
-  "old_index": 20859,
-  "old_name": "crates/rbitcoin-rpc/src/methods/net.rs:6:5: replace getnettotals -> Value with Default::default()",
+  "old_index": 21568,
+  "old_name": "crates/rbitcoin-store/src/bdz.rs:179:9: replace BdzMphf::occ_bytes_resident -> usize with 1",
   "new_cap_used": true,
   "run_id": "46240405355",
   "new_len": 7856,
   "old_len": 31069,
   "new_remaining": 2871,
-  "old_remaining": 30126,
-  "completed_new": 377,
-  "completed_old": 943
+  "old_remaining": 30360,
+  "completed_new": 0,
+  "completed_old": 709
 }
