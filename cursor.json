@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 5286,
-  "old_index": 22700,
-  "old_name": "crates/rbitcoin-store/src/chain.rs:21:9: replace ConfirmedTable::create -> Result<Self, StoreError> with Ok(Default::default())",
+  "new_skip": 5615,
+  "old_index": 23059,
+  "old_name": "crates/rbitcoin-store/src/delta_loc.rs:607:9: replace DeltaLocPlan::reads -> impl Iterator<Item =(u64, &mut Vec<u8>)> with ::std::iter::once((0, Box::leak(Box::new(vec![]))))",
   "new_cap_used": true,
-  "run_id": "46387018012",
-  "new_len": 7856,
-  "old_len": 31069,
-  "new_remaining": 2570,
-  "old_remaining": 30337,
-  "completed_new": 0,
-  "completed_old": 732
+  "run_id": "46694029342",
+  "new_len": 11521,
+  "old_len": 30287,
+  "new_remaining": 5906,
+  "old_remaining": 29928,
+  "completed_new": 329,
+  "completed_old": 359
 }
