@@ -3494,3 +3494,63 @@ MISSED   crates/rbitcoin-store/src/hashhead.rs:1061:34: replace - with + in Slot
 MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:152:12: delete ! in diagnose_txid_probe in 3s build + 5s test
 MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:157:24: replace <= with > in diagnose_txid_probe in 3s build + 5s test
 MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:158:24: replace - with + in diagnose_txid_probe in 3s build + 5s test
+# 46981339341 2 4054387f0f6258167a871bd2292f0647ad6a6ca5
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:158:24: replace - with / in diagnose_txid_probe in 156s build + 112s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:158:15: replace << with >> in diagnose_txid_probe in 15s build + 111s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:160:20: replace - with + in diagnose_txid_probe in 17s build + 111s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:160:20: replace - with / in diagnose_txid_probe in 17s build + 110s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:166:68: replace & with | in diagnose_txid_probe in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:166:68: replace & with ^ in diagnose_txid_probe in 15s build + 111s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:174:25: replace >= with < in diagnose_txid_probe in 16s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:174:53: replace + with * in diagnose_txid_probe in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:174:42: replace - with + in diagnose_txid_probe in 15s build + 110s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:174:42: replace - with / in diagnose_txid_probe in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:261:40: replace match guard path.as_os_str() == "io_uring" with true in is_uring_unavailable in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:261:40: replace match guard path.as_os_str() == "io_uring" with false in is_uring_unavailable in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/head_resolve_denserels.rs:261:57: replace == with != in is_uring_unavailable in 23s build + 111s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:74:9: delete match arm 2 in miss_on_from_code in 150s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:144:5: replace leftover_probe_diag_ready -> bool with true in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:144:5: replace leftover_probe_diag_ready -> bool with false in 16s build + 110s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:144:49: replace != with == in leftover_probe_diag_ready in 16s build + 110s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:230:45: replace - with + in Sample::age_cdf in 16s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:230:45: replace - with / in Sample::age_cdf in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:283:11: replace > with == in add_probe in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:290:11: replace > with == in add_idx in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:297:11: replace > with == in add_body in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:304:10: replace > with == in add_keys in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:311:10: replace > with == in add_cands in 15s build + 110s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:318:10: replace > with == in add_body_lookups in 17s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:360:14: replace > with == in add_hit_ages in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:376:10: replace > with == in add_miss_peeks in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/head_resolve_stats.rs:382:5: replace sample_and_reset -> Sample with Default::default() in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/header_table.rs:279:9: replace HeaderHead::flush -> Result<(), StoreError> with Ok(()) in 150s build + 109s test
+MISSED   crates/rbitcoin-store/src/header_table.rs:288:9: replace HeaderHead::flush_async -> Result<(), StoreError> with Ok(()) in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/header_table.rs:433:43: replace * with + in HeaderTable::rewrite_v24_body_to_88 in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/header_table.rs:433:43: replace * with / in HeaderTable::rewrite_v24_body_to_88 in 15s build + 110s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:44:9: replace HeightFence::empty -> Self with Default::default() in 156s build + 108s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:51:37: replace && with || in HeightFence::from_runs in 34s build + 109s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:99:9: replace HeightFence::is_empty -> bool with true in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:118:37: replace < with == in HeightFence::extend in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:118:37: replace < with > in HeightFence::extend in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:118:37: replace < with <= in HeightFence::extend in 15s build + 110s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:118:46: replace - with / in HeightFence::extend in 16s build + 108s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:173:24: replace > with >= in HeightFence::unconnected_ranges in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:188:31: replace || with && in HeightFence::covers_fk_span in 15s build + 110s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:188:20: replace || with && in HeightFence::covers_fk_span in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/height_fence.rs:260:9: replace MtpRing::empty -> Self with Default::default() in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:161:12: replace > with >= in outs_first_wave_len in 147s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:250:38: replace / with * in PeekGroup::extends in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:253:77: replace < with <= in PeekGroup::extends in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:299:9: replace SpendSlotRun::clear with () in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:344:25: replace < with == in SpendSlotRun::sorted_append in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:344:25: replace < with > in SpendSlotRun::sorted_append in 15s build + 106s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:344:25: replace < with <= in SpendSlotRun::sorted_append in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:348:45: replace >= with < in SpendSlotRun::sorted_append in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:559:51: delete - in pread_grouped_peeks in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:565:20: replace < with > in pread_grouped_peeks in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:566:20: delete ! in pread_grouped_peeks in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:587:20: delete ! in pread_grouped_peeks in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:650:22: replace || with && in run_idx_body_pipeline_backend in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:654:44: replace % with / in run_idx_body_pipeline_backend in 4s build + 9s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:655:45: replace > with >= in run_idx_body_pipeline_backend in 4s build + 9s test
+MISSED   crates/rbitcoin-store/src/idx_body_pipeline.rs:723:41: replace > with < in extend_truncated_txout_jobs in 4s build + 9s test

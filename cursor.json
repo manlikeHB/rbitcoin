@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 5988,
-  "old_index": 23774,
-  "old_name": "crates/rbitcoin-store/src/head_resolve_denserels.rs:158:24: replace - with / in diagnose_txid_probe",
+  "old_index": 24308,
+  "old_name": "crates/rbitcoin-store/src/index_build_uring.rs:74:9: replace IndexWindow::outs -> Option<&[OutputRecord]> with None",
   "new_cap_used": true,
   "run_id": "46981339341",
   "new_len": 11521,
   "old_len": 30287,
   "new_remaining": 5533,
-  "old_remaining": 29962,
-  "completed_new": 373,
-  "completed_old": 325
+  "old_remaining": 29753,
+  "completed_new": 0,
+  "completed_old": 534
 }
