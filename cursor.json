@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 5615,
-  "old_index": 23449,
-  "old_name": "crates/rbitcoin-store/src/fuse8_filter.rs:49:9: replace SealedFuse8::build -> Result<Self, StoreError> with Ok(Default::default())",
+  "new_skip": 5988,
+  "old_index": 23774,
+  "old_name": "crates/rbitcoin-store/src/head_resolve_denserels.rs:158:24: replace - with / in diagnose_txid_probe",
   "new_cap_used": true,
-  "run_id": "46694029342",
+  "run_id": "46981339341",
   "new_len": 11521,
   "old_len": 30287,
-  "new_remaining": 5906,
-  "old_remaining": 29897,
-  "completed_new": 0,
-  "completed_old": 390
+  "new_remaining": 5533,
+  "old_remaining": 29962,
+  "completed_new": 373,
+  "completed_old": 325
 }
