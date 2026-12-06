@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 6937,
-  "old_index": 25898,
-  "old_name": "crates/rbitcoin-store/src/scripthash_mphf.rs:26:5: replace mphf_path -> PathBuf with Default::default()",
+  "old_index": 26882,
+  "old_name": "crates/rbitcoin-store/src/sp_tweaks_uring.rs:44:5: replace jobs_from_ranges -> Vec<PreadJob> with vec![]",
   "new_cap_used": true,
   "run_id": "47626889165",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 6682,
-  "old_remaining": 29688,
-  "completed_new": 266,
-  "completed_old": 299
+  "old_remaining": 29003,
+  "completed_new": 0,
+  "completed_old": 984
 }
