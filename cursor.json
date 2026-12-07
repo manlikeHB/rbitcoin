@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 6937,
-  "old_index": 26882,
-  "old_name": "crates/rbitcoin-store/src/sp_tweaks_uring.rs:44:5: replace jobs_from_ranges -> Vec<PreadJob> with vec![]",
+  "new_skip": 7171,
+  "old_index": 27172,
+  "old_name": "crates/rbitcoin-store/src/store.rs:1550:9: replace Store::tx_height_get_batch -> Result<Vec<Option<u32>>, StoreError> with Ok(vec![None])",
   "new_cap_used": true,
-  "run_id": "47626889165",
+  "run_id": "47785459460",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 6682,
-  "old_remaining": 29003,
-  "completed_new": 0,
-  "completed_old": 984
+  "new_remaining": 6448,
+  "old_remaining": 29697,
+  "completed_new": 234,
+  "completed_old": 290
 }
