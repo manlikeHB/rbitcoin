@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 7401,
-  "old_index": 28730,
-  "old_name": "crates/rbitcoin-store/src/txstat.rs:654:9: replace TxStat::header_blob -> Result<Vec<u8>, StoreError> with Ok(vec![])",
+  "new_skip": 7765,
+  "old_index": 29005,
+  "old_name": "crates/rbitcoin-store/src/var_table.rs:599:23: replace != with == in VarTable::published_meta",
   "new_cap_used": true,
-  "run_id": "48048447374",
+  "run_id": "48297318984",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 6218,
-  "old_remaining": 29542,
-  "completed_new": 0,
-  "completed_old": 445
+  "new_remaining": 5854,
+  "old_remaining": 29712,
+  "completed_new": 364,
+  "completed_old": 275
 }
