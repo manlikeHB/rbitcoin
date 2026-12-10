@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 7765,
-  "old_index": 29415,
-  "old_name": "crates/rbitcoin-store/src/tx_table/packed.rs:546:9: delete match arm SCRIPT_KIND_V17_EMPTY | SCRIPT_KIND_V17_OP_TRUE | SCRIPT_KIND_V17_P2A in xor_script_kind_v17_payload",
+  "new_skip": 8309,
+  "old_index": 29830,
+  "old_name": "crates/rbitcoin-sv2/src/testutil.rs:22:9: replace TpClient::connect -> io::Result<Self> with Ok(Default::default())",
   "new_cap_used": true,
-  "run_id": "48297318984",
+  "run_id": "48573097842",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 5854,
-  "old_remaining": 29577,
-  "completed_new": 0,
-  "completed_old": 410
+  "new_remaining": 5310,
+  "old_remaining": 29572,
+  "completed_new": 544,
+  "completed_old": 415
 }
