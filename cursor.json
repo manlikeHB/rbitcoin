@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 8309,
-  "old_index": 29830,
-  "old_name": "crates/rbitcoin-sv2/src/testutil.rs:22:9: replace TpClient::connect -> io::Result<Self> with Ok(Default::default())",
+  "old_index": 1299,
+  "old_name": "crates/rbitcoin-consensus/src/trust.rs:21:5: replace note_block_height with ()",
   "new_cap_used": true,
   "run_id": "48573097842",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 5310,
-  "old_remaining": 29572,
-  "completed_new": 544,
-  "completed_old": 415
+  "old_remaining": 28531,
+  "completed_new": 0,
+  "completed_old": 1456
 }
