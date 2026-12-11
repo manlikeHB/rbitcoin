@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 8675,
-  "old_index": 1336,
-  "old_name": "crates/rbitcoin-consensus/src/tx_precompute.rs:32:9: replace TxConnectPrecompute::weight_wu -> u64 with 0",
+  "old_index": 3486,
+  "old_name": "crates/rbitcoin-ibd/src/ibd/mod.rs:1188:46: replace && with || in ibd_cancellable",
   "new_cap_used": true,
   "run_id": "48818179064",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 4944,
-  "old_remaining": 29950,
-  "completed_new": 366,
-  "completed_old": 37
+  "old_remaining": 27837,
+  "completed_new": 0,
+  "completed_old": 2150
 }
