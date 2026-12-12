@@ -5022,3 +5022,13 @@ MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1215:17: replace && with || in ibd_c
 MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1215:28: replace < with <= in ibd_cancellable in 3s build + 23s test
 MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1273:38: replace >= with < in ibd_cancellable in 3s build + 23s test
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:622:16: replace || with && in collect_height_band in 78s build + 23s test
+# 48989372223 2 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 0 in 69s build + 20s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 1 in 2s build + 20s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1572:13: replace < with <= in split_wave_into_load_batches_kind in 71s build + 20s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:295:9: replace HeaderWalk::has_checkpoints -> bool with false in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:338:36: replace || with && in HeaderWalk::indexed_band_end in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:616:41: delete ! in log_status in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:697:86: replace > with == in settle_walk_peer in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:697:86: replace > with < in settle_walk_peer in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:697:86: replace > with >= in settle_walk_peer in 1s build + 11s test

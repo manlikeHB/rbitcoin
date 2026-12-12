@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 9003,
-  "old_index": 3909,
-  "old_name": "crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:115:9: replace LoadAheadState::pipeline_for -> WireLoadPipeline<'_> with Default::default()",
+  "old_index": 4929,
+  "old_name": "crates/rbitcoin-ibd/src/ibd/header_walk.rs:726:38: replace == with != in settle_walk_peer",
   "new_cap_used": true,
   "run_id": "48989372223",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 4616,
-  "old_remaining": 29564,
-  "completed_new": 328,
-  "completed_old": 423
+  "old_remaining": 28967,
+  "completed_new": 0,
+  "completed_old": 1020
 }
