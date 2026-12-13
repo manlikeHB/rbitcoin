@@ -5109,3 +5109,16 @@ MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1927:15: replace > with < in drop_queue_above in 1s build + 10s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1927:27: delete ! in drop_queue_above in 1s build + 10s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1999:25: replace == with != in known in 1s build + 10s test
+# 49118118325 2 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 13s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2998:21: replace != with == in remember_milestone in 75s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3030:13: replace != with == in publish_work in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3041:8: delete ! in publish_work in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3659:55: replace && with || in ensure_reserved in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3732:26: replace == with != in confirmed_chain_tail in 3s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 13s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched from struct Self expression in WitnessLead::retire in 2s build + 13s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:766:5: replace read_platform_rss -> ProcessRss with Default::default() in 75s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:596:30: replace && with || in log_progress_tick in 74s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:62:41: replace != with == in IbdReorgState::hold_body in 74s build + 23s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:516:34: replace == with != in extend_valid_header_tip in 3s build + 23s test
