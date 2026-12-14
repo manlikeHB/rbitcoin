@@ -5122,3 +5122,73 @@ MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:766:5: replace read_platform_rs
 MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:596:30: replace && with || in log_progress_tick in 74s build + 23s test
 MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:62:41: replace != with == in IbdReorgState::hold_body in 74s build + 23s test
 MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:516:34: replace == with != in extend_valid_header_tip in 3s build + 23s test
+# 49315036746 1 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:524:9: replace || with && in read_slot in 132s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:523:9: replace || with && in read_slot in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:522:9: replace || with && in read_slot in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:521:9: replace || with && in read_slot in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:540:33: replace > with == in read_slot in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:540:33: replace > with >= in read_slot in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:559:64: replace > with == in load_best_tail in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:559:64: replace > with < in load_best_tail in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:559:64: replace > with >= in load_best_tail in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:574:64: replace || with && in tail_span in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:574:23: replace || with && in tail_span in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:574:77: replace > with < in tail_span in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:579:15: replace || with && in tail_span in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:579:20: replace > with == in tail_span in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:579:20: replace > with >= in tail_span in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:586:17: replace < with == in header_published in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:586:17: replace < with > in header_published in 15s build + 110s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:586:17: replace < with <= in header_published in 15s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:610:24: replace > with == in select_guard in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:621:25: replace > with == in select_guard in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:621:25: replace > with < in select_guard in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:621:25: replace > with >= in select_guard in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:632:42: replace && with || in select_guard in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:632:45: delete ! in select_guard in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:664:33: replace || with && in restore_page0 in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:664:28: replace != with == in restore_page0 in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:664:56: replace == with != in restore_page0 in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:675:24: replace || with && in restore_page0 in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:685:9: replace && with || in page_holds in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:684:9: replace && with || in page_holds in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:683:16: replace >= with < in page_holds in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:684:33: replace == with != in page_holds in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:685:56: replace == with != in page_holds in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:689:22: replace && with || in stamp_loaded_len in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:689:18: replace > with == in stamp_loaded_len in 12s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:689:37: replace >= with < in stamp_loaded_len in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:698:33: replace > with == in recorded_len in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:712:15: replace || with && in restore_tail_block in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:712:22: replace < with > in restore_tail_block in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:723:35: replace || with && in restore_tail_block in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:723:58: replace < with > in restore_tail_block in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:738:9: replace || with && in zero_tail_is_record in 15s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:737:9: replace || with && in zero_tail_is_record in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:736:9: replace || with && in zero_tail_is_record in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:735:10: replace == with != in zero_tail_is_record in 20s build + 110s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:736:17: replace == with != in zero_tail_is_record in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:737:17: replace == with != in zero_tail_is_record in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:749:23: replace || with && in refuse_zero_prefix in 21s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:749:18: replace == with != in refuse_zero_prefix in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:749:35: replace == with != in refuse_zero_prefix in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:764:9: replace && with || in refuse_zero_prefix in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:763:9: replace && with || in refuse_zero_prefix in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:762:9: replace && with || in refuse_zero_prefix in 15s build + 110s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:762:16: replace >= with < in refuse_zero_prefix in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:763:12: delete ! in refuse_zero_prefix in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:764:12: delete ! in refuse_zero_prefix in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:764:28: replace && with || in refuse_zero_prefix in 14s build + 109s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:948:81: replace - with + in HeightIndex::retain_outside in 94s build + 26s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:948:81: replace - with / in HeightIndex::retain_outside in 3s build + 25s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:332:18: delete ! in trust_script_reason in 124s build + 92s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1256:58: replace || with && in ActiveMempool::maybe_compact in 10s build + 90s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1256:37: replace > with == in ActiveMempool::maybe_compact in 12s build + 91s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1256:80: replace > with == in ActiveMempool::maybe_compact in 11s build + 91s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2078:52: replace && with || in ActiveMempool::check_truc in 12s build + 91s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2378:22: replace > with >= in ActiveMempool::check_package_shape in 1s build + 2s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2439:22: replace < with > in ActiveMempool::package_is_child_with_parents in 1s build + 1s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2572:82: delete ! in ActiveMempool::dust_spender in 1s build + 1s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2737:24: delete ! in ActiveMempool::restore_victims in 1s build + 1s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2859:14: replace > with == in ActiveMempool::remove_live_txids in 1s build + 2s test
