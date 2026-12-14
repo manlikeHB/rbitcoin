@@ -5192,3 +5192,7 @@ MISSED   crates/rbitcoin-mempool/src/accept.rs:2439:22: replace < with > in Acti
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2572:82: delete ! in ActiveMempool::dust_spender in 1s build + 1s test
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2737:24: delete ! in ActiveMempool::restore_victims in 1s build + 1s test
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2859:14: replace > with == in ActiveMempool::remove_live_txids in 1s build + 2s test
+# 49315036746 2 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:157:19: replace > with >= in first_bucket_above in 9s build + 78s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:333:9: replace Mempool::clear_dirty with () in 99s build + 78s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1290:33: replace || with && in ChainHub::maintain_pool_after_ibd in 8s build + 56s test
