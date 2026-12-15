@@ -5196,3 +5196,54 @@ MISSED   crates/rbitcoin-mempool/src/accept.rs:2859:14: replace > with == in Act
 MISSED   crates/rbitcoin-mempool/src/fee_est.rs:157:19: replace > with >= in first_bucket_above in 9s build + 78s test
 MISSED   crates/rbitcoin-mempool/src/store.rs:333:9: replace Mempool::clear_dirty with () in 99s build + 78s test
 MISSED   crates/rbitcoin-net/src/chain.rs:1290:33: replace || with && in ChainHub::maintain_pool_after_ibd in 8s build + 56s test
+# 49632404236 1 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:369:35: replace != with == in DeltaLoc::truncate_to_zero_header_first in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:695:51: replace > with >= in load_ovf in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:752:27: replace * with + in refuse_ovf_hole in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:761:23: replace * with + in refuse_ovf_hole in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:761:23: replace * with / in refuse_ovf_hole in 12s build + 109s test
+MISSED   crates/rbitcoin-store/src/delta_loc.rs:778:26: replace > with >= in refuse_ovf_hole in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/durability.rs:26:5: replace skip_in_this_process with () in 131s build + 110s test
+MISSED   crates/rbitcoin-store/src/durability.rs:32:5: replace flushes_skipped -> bool with false in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/file.rs:120:42: replace + with * in write_meta_file in 138s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:198:17: replace != with == in write_named_tmp in 19s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:219:19: replace match guard e.kind() != std::io::ErrorKind::NotFound with false in open_tmp in 19s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:844:43: replace > with >= in TableFile::open_header in 21s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:965:16: replace >= with < in TableFile::shrink_to in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:1107:9: replace TableFile::probe_bulk_write -> crate::write_probe::Landing with Default::default() in 14s build + 111s test
+MISSED   crates/rbitcoin-store/src/file.rs:1119:9: replace TableFile::probe_file -> Option<&File> with None in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:1119:9: replace TableFile::probe_file -> Option<&File> with Some(Box::leak(Box::new(Default::default()))) in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:1119:10: delete ! in TableFile::probe_file in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:1125:9: replace TableFile::probe_header -> Option<u64> with None in 14s build + 111s test
+MISSED   crates/rbitcoin-store/src/file.rs:1125:9: replace TableFile::probe_header -> Option<u64> with Some(0) in 14s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:1125:9: replace TableFile::probe_header -> Option<u64> with Some(1) in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:1137:9: replace TableFile::probe -> crate::write_probe::Landing with Default::default() in 13s build + 111s test
+MISSED   crates/rbitcoin-store/src/file.rs:1331:25: replace && with || in TableFile::publish_synced_len in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/file.rs:1331:32: replace > with >= in TableFile::publish_synced_len in 14s build + 108s test
+MISSED   crates/rbitcoin-store/src/file.rs:1335:35: replace > with >= in TableFile::publish_synced_len in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/file.rs:1571:70: replace < with == in TableFile::grow_to_at_least in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/file.rs:1571:70: replace < with > in TableFile::grow_to_at_least in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/file.rs:1571:70: replace < with <= in TableFile::grow_to_at_least in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/file.rs:1772:59: delete - in TableFile::durable_sync_overlapped in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/file.rs:1783:89: delete - in TableFile::durable_sync_overlapped in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:425:14: replace < with <= in read_page in 132s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:770:20: replace != with == in HashHead::persist_table_image in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:772:49: replace * with + in HashHead::persist_table_image in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:772:49: replace * with / in HashHead::persist_table_image in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:772:41: replace / with % in HashHead::persist_table_image in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:772:41: replace / with * in HashHead::persist_table_image in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:772:36: replace - with + in HashHead::persist_table_image in 12s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:772:36: replace - with / in HashHead::persist_table_image in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:774:37: replace * with / in HashHead::persist_table_image in 14s build + 111s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:775:30: replace - with + in HashHead::persist_table_image in 14s build + 111s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:775:30: replace - with / in HashHead::persist_table_image in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:791:21: replace == with != in HashHead::persist_table_image in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:1084:36: replace - with + in SlotPageCache<'a>::flush in 13s build + 109s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:1084:36: replace - with / in SlotPageCache<'a>::flush in 14s build + 109s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:1091:27: replace += with -= in SlotPageCache<'a>::flush in 13s build + 108s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:1091:27: replace += with *= in SlotPageCache<'a>::flush in 13s build + 110s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:1117:31: replace >= with < in SlotPageCache<'a>::flush in 12s build + 108s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1716:12: delete ! in ChainHub::chaintips in 112s build + 65s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1921:9: replace ChainHub::invalid_blocks -> Vec<BlockHash> with vec![] in 10s build + 26s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2135:16: delete ! in ChainHub::persist_headers_batch in 5s build + 27s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2841:43: replace == with != in ChainHub::mine_paying_block in 5s build + 27s test
