@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 9867,
-  "old_index": 9023,
-  "old_name": "crates/rbitcoin-net/src/chain.rs:3140:9: replace ChainHub::invalidate_block_async -> Result<(), NetError> with Ok(())",
+  "old_index": 9605,
+  "old_name": "crates/rbitcoin-net/src/compact.rs:574:33: replace += with -= in reconstruct_stats_from_wtxids",
   "new_cap_used": true,
   "run_id": "49632404236",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 3752,
-  "old_remaining": 29787,
-  "completed_new": 327,
-  "completed_old": 200
+  "old_remaining": 29405,
+  "completed_new": 0,
+  "completed_old": 582
 }

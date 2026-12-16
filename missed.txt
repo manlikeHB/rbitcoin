@@ -5247,3 +5247,8 @@ MISSED   crates/rbitcoin-net/src/chain.rs:1716:12: delete ! in ChainHub::chainti
 MISSED   crates/rbitcoin-net/src/chain.rs:1921:9: replace ChainHub::invalid_blocks -> Vec<BlockHash> with vec![] in 10s build + 26s test
 MISSED   crates/rbitcoin-net/src/chain.rs:2135:16: delete ! in ChainHub::persist_headers_batch in 5s build + 27s test
 MISSED   crates/rbitcoin-net/src/chain.rs:2841:43: replace == with != in ChainHub::mine_paying_block in 5s build + 27s test
+# 49632404236 2 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-net/src/chain.rs:3224:28: replace && with || in ChainHub::invalidate_block_inner in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3268:13: replace || with && in ChainHub::reconsider_block_inner in 8s build + 56s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3703:42: replace && with || in ChainHub::accept_incoming in 8s build + 56s test
+MISSED   crates/rbitcoin-net/src/chain.rs:5161:9: replace ChainHub::take_header_contextual_checks -> u64 with 1 in 90s build + 56s test
