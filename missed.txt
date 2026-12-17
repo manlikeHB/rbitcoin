@@ -5309,3 +5309,93 @@ MISSED   crates/rbitcoin-store/src/io_handle.rs:581:38: delete - in injected_syn
 MISSED   crates/rbitcoin-store/src/io_handle.rs:607:59: replace == with != in arm_fail_flush in 12s build + 75s test
 MISSED   crates/rbitcoin-store/src/io_handle.rs:644:31: replace == with != in take_fail_pread in 10s build + 74s test
 MISSED   crates/rbitcoin-net/src/i2p_sam.rs:386:27: replace match guard stream_socket_dead(&e) with false in I2pDialer::stream_connect in 83s build + 47s test
+# 49993943752 1 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:112:12: delete ! in IocpEngine::associate in 129s build + 91s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:118:43: replace && with || in IocpEngine::associate in 0s build + 89s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:118:16: replace == with != in IocpEngine::associate in 0s build + 88s test
+MISSED   crates/rbitcoin-store/src/io_session_iocp.rs:170:9: replace IocpEngine::push_sync -> Result<(), StoreError> with Ok(()) in 0s build + 88s test
+MISSED   crates/rbitcoin-store/src/loc_table.rs:110:62: replace + with * in commit_staged in 127s build + 90s test
+MISSED   crates/rbitcoin-store/src/loc_table.rs:156:25: replace + with * in loc_window_groups in 15s build + 92s test
+MISSED   crates/rbitcoin-store/src/loc_table.rs:157:18: replace < with > in loc_window_groups in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:22:25: replace + with * in 127s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:566:55: replace && with || in guard_file_name in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:566:35: replace && with || in guard_file_name in 15s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:612:9: replace || with && in valid_guard_name in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:611:9: replace || with && in valid_guard_name in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:610:19: replace > with == in valid_guard_name in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:610:19: replace > with >= in valid_guard_name in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:619:43: replace || with && in valid_guard_name in 15s build + 89s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:619:28: replace || with && in valid_guard_name in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:640:15: replace >= with < in write_restored_page in 14s build + 89s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:643:19: replace - with + in write_restored_page in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:643:19: replace - with / in write_restored_page in 14s build + 89s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:682:8: delete ! in ensure_mark_parent in 14s build + 89s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:695:28: replace == with != in remove_mark in 14s build + 89s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:830:17: replace < with > in commit_appends_once in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:836:29: replace != with == in commit_appends_once in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:839:30: replace != with == in commit_appends_once in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:885:25: replace || with && in mark_group_pages in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:885:18: replace < with == in mark_group_pages in 15s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:885:18: replace < with <= in mark_group_pages in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:901:37: replace + with * in mark_group_pages in 126s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:901:33: replace + with - in mark_group_pages in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:901:33: replace + with * in mark_group_pages in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:903:26: replace < with > in mark_group_pages in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:903:13: replace / with * in mark_group_pages in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:910:22: replace < with == in mark_group_pages in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:910:22: replace < with <= in mark_group_pages in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:910:27: replace + with - in mark_group_pages in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:915:26: replace || with && in mark_group_pages in 15s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:915:55: replace + with - in mark_group_pages in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:928:41: replace || with && in mark_group_pages in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:969:5: replace probe_armed_covers -> bool with true in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:969:5: replace probe_armed_covers -> bool with false in 15s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:973:27: replace & with | in probe_armed_covers in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:973:27: replace & with ^ in probe_armed_covers in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:973:29: delete ! in probe_armed_covers in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:973:36: replace - with + in probe_armed_covers in 15s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:973:36: replace - with / in probe_armed_covers in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:974:16: replace < with == in probe_armed_covers in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:974:16: replace < with > in probe_armed_covers in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:974:16: replace < with <= in probe_armed_covers in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:974:25: replace + with - in probe_armed_covers in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:974:25: replace + with * in probe_armed_covers in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:975:12: delete ! in probe_armed_covers in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:978:14: replace += with -= in probe_armed_covers in 15s build + 92s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:978:14: replace += with *= in probe_armed_covers in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:986:5: replace probe_armed_touches -> bool with true in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:986:5: replace probe_armed_touches -> bool with false in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:986:12: replace == with != in probe_armed_touches in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:993:27: replace & with | in probe_armed_touches in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:993:27: replace & with ^ in probe_armed_touches in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:993:29: delete ! in probe_armed_touches in 14s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:993:36: replace - with + in probe_armed_touches in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:993:36: replace - with / in probe_armed_touches in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:994:16: replace < with == in probe_armed_touches in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:994:16: replace < with > in probe_armed_touches in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:994:16: replace < with <= in probe_armed_touches in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:994:25: replace + with - in probe_armed_touches in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:994:25: replace + with * in probe_armed_touches in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:998:14: replace += with -= in probe_armed_touches in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/page_guard.rs:998:14: replace += with *= in probe_armed_touches in 13s build + 91s test
+MISSED   crates/rbitcoin-net/src/peer.rs:312:9: replace || with && in keep_staged_body_after_accept_err in 5s build + 21s test
+MISSED   crates/rbitcoin-net/src/peer.rs:311:9: replace || with && in keep_staged_body_after_accept_err in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:315:36: replace && with || in keep_staged_body_after_accept_err in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:408:28: replace * with + in 5s build + 21s test
+MISSED   crates/rbitcoin-net/src/peer.rs:408:23: replace + with - in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:408:23: replace + with * in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:422:9: replace || with && in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:421:9: replace || with && in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:420:25: replace > with == in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:420:25: replace > with >= in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:421:24: replace > with == in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:421:24: replace > with >= in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:422:25: replace > with == in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:422:25: replace > with >= in decode_queue_over_cap in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:433:10: replace == with != in add_decode_q_heavy in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:440:10: replace == with != in sub_decode_q_heavy in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:494:9: replace DecodeQueue::front_len -> usize with 0 in 6s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:494:9: replace DecodeQueue::front_len -> usize with 1 in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:498:9: replace DecodeQueue::front_heavy -> bool with true in 6s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:498:9: replace DecodeQueue::front_heavy -> bool with false in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peer.rs:573:9: replace <impl Drop for DecodeQueue>::drop with () in 12s build + 22s test
