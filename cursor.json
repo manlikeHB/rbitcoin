@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 10915,
-  "old_index": 11177,
-  "old_name": "crates/rbitcoin-net/src/peer_dos.rs:38:5: replace inbound_semaphore -> Arc<Semaphore> with Arc::new(Default::default())",
+  "old_index": 11753,
+  "old_name": "crates/rbitcoin-net/src/peers.rs:3674:42: replace * with /",
   "new_cap_used": true,
   "run_id": "50236001382",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 2704,
-  "old_remaining": 29907,
-  "completed_new": 441,
-  "completed_old": 80
+  "old_remaining": 29411,
+  "completed_new": 0,
+  "completed_old": 576
 }
