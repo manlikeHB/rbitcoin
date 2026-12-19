@@ -5543,3 +5543,56 @@ MISSED   crates/rbitcoin-net/src/peers.rs:3539:46: replace || with && in PeerHub
 MISSED   crates/rbitcoin-net/src/peers.rs:3545:62: replace < with <= in PeerHub::try_start_headers_sync in 4s build + 19s test
 MISSED   crates/rbitcoin-net/src/peers.rs:3545:67: replace * with + in PeerHub::try_start_headers_sync in 5s build + 19s test
 MISSED   crates/rbitcoin-net/src/peers.rs:3674:42: replace * with + in 5s build + 20s test
+# 50450551431 1 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:657:9: replace SpillKind::stopped -> &'static str with "" in 103s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:657:9: replace SpillKind::stopped -> &'static str with "xyzzy" in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:674:9: replace <impl SpillMap for Key16PackMap>::is_empty -> bool with false in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/scripthash_materialize.rs:688:9: replace <impl SpillMap for PostPackMap>::is_empty -> bool with false in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/scripthash_mphf.rs:43:8: replace ^ with | in mix_key16 in 106s build + 93s test
+MISSED   crates/rbitcoin-store/src/seg_pair.rs:117:58: replace && with || in SegDirs::open in 107s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:665:58: replace == with != in SegmentedTxHead::find_candidate in 105s build + 93s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:826:20: delete ! in SegmentedTxHead::sealed_segment_cands in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:884:18: replace match guard count == 0 with false in SegmentedTxHead::open_tail_rebuild_from in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:1235:29: replace && with || in SegmentedTxHead::drop_segments_past in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/segmented_head.rs:1418:57: delete ! in refuse_legacy_mono_head in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:144:24: replace < with <= in <impl Drop for StagedBlocks<'_>>::drop in 103s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:307:47: replace || with && in SpTweaksTable::open_or_create in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:617:25: replace < with == in SpTweaksTable::stage_blocks::undo_slot_plan in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:617:25: replace < with > in SpTweaksTable::stage_blocks::undo_slot_plan in 12s build + 92s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:617:25: replace < with <= in SpTweaksTable::stage_blocks::undo_slot_plan in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:630:44: replace + with * in SpTweaksTable::stage_blocks in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:642:27: replace + with - in SpTweaksTable::stage_blocks in 14s build + 94s test
+MISSED   crates/rbitcoin-store/src/sp_tweaks.rs:642:27: replace + with * in SpTweaksTable::stage_blocks in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_annotate.rs:34:46: delete ! in decide_annotate in 114s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_annotate.rs:43:44: replace | with ^ in decide_annotate in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_annotate.rs:50:40: replace | with & in decide_annotate in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_annotate.rs:65:14: replace > with == in multi_list_contains in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_annotate.rs:65:14: replace > with >= in multi_list_contains in 12s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:131:42: replace / with * in 108s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:332:34: replace * with + in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:338:35: replace + with * in 17s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:356:5: replace note_delta_record_serial with () in 17s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:356:48: replace + with * in note_delta_record_serial in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:396:5: replace delta_record_io -> (u64, u64) with (1, 0) in 20s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:451:46: replace / with % in open_notes_after in 21s build + 94s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:494:56: replace / with % in SealedNotes::index in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:496:40: replace + with * in SealedNotes::index in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:496:22: replace - with + in SealedNotes::index in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:496:22: replace - with / in SealedNotes::index in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:499:24: replace - with + in SealedNotes::index in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:503:52: replace - with + in SealedNotes::index in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:522:14: replace + with * in SealedNotes::lower_bound in 11s build + 92s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:658:37: replace - with + in Base::unset in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:2497:13: delete field since_ms from struct CheckpointReport expression in SpendPageLog::checkpoint_once in 4s build + 8s test
+MISSED   crates/rbitcoin-store/src/spend_delta.rs:3320:13: delete field dir_pages from struct Plan expression in SpendPageLog::clip in 3s build + 8s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3674:42: replace * with / in 96s build + 56s test
+MISSED   crates/rbitcoin-net/src/peers.rs:4229:56: replace || with && in PeerHub::queue_feefilter_all in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peers.rs:4473:37: replace == with != in PeerHub::socket_still_current in 9s build + 55s test
+MISSED   crates/rbitcoin-net/src/peers.rs:4570:30: replace && with || in PeerHub::note_default_port in 9s build + 55s test
+MISSED   crates/rbitcoin-net/src/peers.rs:4862:25: replace < with <= in PeerHub::maybe_select_hb in 10s build + 55s test
+MISSED   crates/rbitcoin-net/src/peers.rs:5020:72: replace && with || in PeerHub::live_outbound_full_relay_nets in 9s build + 56s test
+MISSED   crates/rbitcoin-net/src/peers.rs:5020:37: replace == with != in PeerHub::live_outbound_full_relay_nets in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peers.rs:5020:75: delete ! in PeerHub::live_outbound_full_relay_nets in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peers.rs:5067:45: replace && with || in PeerHub::make_room_for_tx_relay_inbound in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peers.rs:5123:19: replace += with *= in PeerHub::disconnect_net in 5s build + 22s test
+MISSED   crates/rbitcoin-net/src/peers.rs:5126:11: replace > with == in PeerHub::disconnect_net in 5s build + 22s test

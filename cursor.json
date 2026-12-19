@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 10915,
-  "old_index": 11753,
-  "old_name": "crates/rbitcoin-net/src/peers.rs:3674:42: replace * with /",
+  "new_skip": 11400,
+  "old_index": 11953,
+  "old_name": "crates/rbitcoin-net/src/peers.rs:5151:5: replace pick_stale_follow_evict -> Option<u64> with Some(0)",
   "new_cap_used": true,
-  "run_id": "50236001382",
+  "run_id": "50450551431",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 2704,
-  "old_remaining": 29411,
-  "completed_new": 0,
-  "completed_old": 576
+  "new_remaining": 2219,
+  "old_remaining": 29787,
+  "completed_new": 485,
+  "completed_old": 200
 }
