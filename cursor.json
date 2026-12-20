@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 11400,
-  "old_index": 12475,
-  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:57:5: replace arm_template_prev_sample -> TemplatePrevSample with Default::default()",
+  "new_skip": 11800,
+  "old_index": 12614,
+  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:1678:22: replace != with == in <impl Drop for TemplateHold<'_>>::drop",
   "new_cap_used": true,
-  "run_id": "50450551431",
+  "run_id": "50587217247",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 2219,
-  "old_remaining": 29465,
-  "completed_new": 0,
-  "completed_old": 522
+  "new_remaining": 1819,
+  "old_remaining": 29848,
+  "completed_new": 400,
+  "completed_old": 139
 }
