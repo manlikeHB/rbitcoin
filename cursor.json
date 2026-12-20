@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 11800,
-  "old_index": 12614,
-  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:1678:22: replace != with == in <impl Drop for TemplateHold<'_>>::drop",
+  "old_index": 13296,
+  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:7810:70: replace += with *= in MempoolHub::load_core_mempool_dat",
   "new_cap_used": true,
   "run_id": "50587217247",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 1819,
-  "old_remaining": 29848,
-  "completed_new": 400,
-  "completed_old": 139
+  "old_remaining": 29305,
+  "completed_new": 0,
+  "completed_old": 682
 }
