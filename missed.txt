@@ -5848,3 +5848,92 @@ MISSED   crates/rbitcoin-net/src/v1.rs:140:16: replace > with >= in V1Reader<R>:
 MISSED   crates/rbitcoin-net/src/v1.rs:165:39: replace < with == in V1Writer<W>::write_contents in 8s build + 55s test
 MISSED   crates/rbitcoin-net/src/v1.rs:165:39: replace < with > in V1Writer<W>::write_contents in 8s build + 55s test
 MISSED   crates/rbitcoin-net/src/v1.rs:165:39: replace < with <= in V1Writer<W>::write_contents in 8s build + 56s test
+# 50742575509 2 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-net/src/v2.rs:386:37: replace > with >= in V2SessionReader<R>::read_packet in 79s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:570:44: replace == with != in command_from_12 in 6s build + 46s test
+MISSED   crates/rbitcoin-net/src/v2.rs:587:43: replace match guard gh.locator_hashes.len() > MAX_LOCATOR_SZ with false in encode_v2_contents in 5s build + 46s test
+MISSED   crates/rbitcoin-net/src/v2.rs:590:42: replace match guard gb.locator_hashes.len() > MAX_LOCATOR_SZ with false in encode_v2_contents in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:587:67: replace > with == in encode_v2_contents in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:587:67: replace > with >= in encode_v2_contents in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:590:66: replace > with == in encode_v2_contents in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:590:66: replace > with >= in encode_v2_contents in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:597:9: delete match arm NetworkMessage::Unknown{command, ..} in encode_v2_contents in 10s build + 46s test
+MISSED   crates/rbitcoin-net/src/v2.rs:601:19: replace > with == in encode_v2_contents in 10s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:601:19: replace > with >= in encode_v2_contents in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:677:22: replace > with == in framed_payload in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/v2.rs:677:22: replace > with >= in framed_payload in 6s build + 46s test
+MISSED   crates/rbitcoin-net/src/v2.rs:863:24: replace && with || in bip324_halves in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/versionbits_warn.rs:91:42: replace || with && in UnknownBitsScan::advance in 79s build + 46s test
+MISSED   crates/rbitcoin-net/src/parent_req.rs:353:57: replace && with || in ParentTracker::rearm_existing in 80s build + 47s test
+MISSED   crates/rbitcoin-net/src/parent_req.rs:353:39: replace && with || in ParentTracker::rearm_existing in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/parent_req.rs:353:30: replace == with != in ParentTracker::rearm_existing in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/parent_req.rs:353:49: replace != with == in ParentTracker::rearm_existing in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/parent_req.rs:533:64: replace <= with > in ParentTracker::select in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/parent_req.rs:619:33: delete ! in ParentTracker::slot_all_failed in 5s build + 47s test
+MISSED   crates/rbitcoin-net/src/parent_req.rs:685:19: replace == with != in ParentTracker::note_removed_ann in 6s build + 46s test
+MISSED   crates/rbitcoin-node/src/cli.rs:156:29: replace && with || in apply_operator_kvs in 109s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:156:16: replace == with != in apply_operator_kvs in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:156:32: delete ! in apply_operator_kvs in 3s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:161:31: replace && with || in apply_operator_kvs in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:161:16: replace == with != in apply_operator_kvs in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:161:34: delete ! in apply_operator_kvs in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:165:16: replace == with != in apply_operator_kvs in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:168:16: delete ! in apply_operator_kvs in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:284:23: delete ! in cli_main in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:299:13: replace > with == in cli_main in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:602:77: replace || with && in parse_cli_flag in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:602:60: replace || with && in parse_cli_flag in 2s build + 22s test
+MISSED   crates/rbitcoin-node/src/cli.rs:602:40: replace || with && in parse_cli_flag in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:602:23: replace || with && in parse_cli_flag in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:645:9: delete match arm crate::error::NodeError::FutureTip | crate::error::NodeError::Init(_) in print_run_err in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/cli.rs:646:9: delete match arm crate::error::NodeError::Locked(_) in print_run_err in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:52:19: replace > with == in parse_btc_to_sat in 107s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:52:19: replace > with < in parse_btc_to_sat in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:52:19: replace > with >= in parse_btc_to_sat in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:384:9: replace NodeEnv::from_env -> Result<Self, NodeError> with Ok(Default::default()) in 5s build + 24s test
+MISSED   crates/rbitcoin-node/src/config.rs:758:9: replace NodeConfig::subversion -> Result<String, crate::error::NodeError> with Ok(String::new()) in 6s build + 24s test
+MISSED   crates/rbitcoin-node/src/config.rs:758:9: replace NodeConfig::subversion -> Result<String, crate::error::NodeError> with Ok("xyzzy".into()) in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:891:91: replace * with + in NodeConfig::chain_params in 4s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:969:58: delete ! in NodeConfig::validate in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1116:20: replace match guard !self.listen.connect.is_empty() || self.listen.connect_dns.len() > 1 || self .listen .connect_dns .iter() .any(|h| !h.eq_ignore_ascii_case(host)) with false in NodeConfig::connect_matches_trust_peer in 3s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1118:21: replace || with && in NodeConfig::connect_matches_trust_peer in 4s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1117:21: replace || with && in NodeConfig::connect_matches_trust_peer in 2s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:1117:54: replace > with == in NodeConfig::connect_matches_trust_peer in 2s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:1117:54: replace > with >= in NodeConfig::connect_matches_trust_peer in 2s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:1122:34: delete ! in NodeConfig::connect_matches_trust_peer in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1368:9: replace NodeConfig::rpc_cookie_path -> Option<PathBuf> with None in 3s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1428:32: delete ! in NodeConfig::ensure_datadir in 2s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:1637:13: delete match arm "tor_control_cookie" in NodeConfig::apply_kv in 3s build + 24s test
+MISSED   crates/rbitcoin-node/src/config.rs:1911:13: delete match arm "rpcuser" | "rpcpassword" in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1925:13: delete match arm "rpc_token_file" in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2003:13: delete match arm "net_permission_relay" in NodeConfig::apply_kv in 4s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:2006:13: delete match arm "net_permission_force_relay" in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2027:13: delete match arm "startup_notify" in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2051:13: delete match arm "limit_cluster_size" in NodeConfig::apply_kv in 2s build + 24s test
+MISSED   crates/rbitcoin-node/src/config.rs:2157:13: delete match arm "mock_time" in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2181:13: delete match arm "block_version" in NodeConfig::apply_kv in 4s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:2187:13: delete match arm "block_min_tx_fee" in NodeConfig::apply_kv in 4s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:2197:13: delete match arm "alert_notify" in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1646:65: replace || with && in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1776:26: replace || with && in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1776:40: replace > with == in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1776:40: replace > with >= in NodeConfig::apply_kv in 4s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:1789:32: replace > with >= in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2028:20: delete ! in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2161:22: replace < with == in NodeConfig::apply_kv in 2s build + 22s test
+MISSED   crates/rbitcoin-node/src/config.rs:2161:22: replace < with > in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2161:22: replace < with <= in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2176:22: replace < with == in NodeConfig::apply_kv in 4s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2176:22: replace < with <= in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2198:20: delete ! in NodeConfig::apply_kv in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2319:18: replace > with >= in parse_minimum_chain_work in 2s build + 23s test
+MISSED   crates/rbitcoin-node/src/config.rs:2360:9: replace || with && in parse_connect_target in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/config.rs:2359:9: replace || with && in parse_connect_target in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:91:13: delete match arm 1 in Phase::from_u8 in 3s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:92:13: delete match arm 2 in Phase::from_u8 in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:93:13: delete match arm 3 in Phase::from_u8 in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:166:18: replace != with == in NodeStatus::ready_snapshot in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:239:9: replace <impl Drop for HealthHandle>::drop with () in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:252:8: delete ! in run_health in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:394:5: replace healthz -> &'static str with "" in 2s build + 3s test
+MISSED   crates/rbitcoin-node/src/health.rs:394:5: replace healthz -> &'static str with "xyzzy" in 2s build + 3s test
