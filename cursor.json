@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 12200,
-  "old_index": 14341,
-  "old_name": "crates/rbitcoin-node/src/inhibit.rs:22:9: replace SuspendInhibit::try_start -> Option<Self> with None",
+  "new_skip": 12571,
+  "old_index": 14555,
+  "old_name": "crates/rbitcoin-node/src/run.rs:2815:24: replace > with == in run_ibd_or_skip",
   "new_cap_used": true,
-  "run_id": "50742575509",
+  "run_id": "50996397547",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 1419,
-  "old_remaining": 29134,
-  "completed_new": 0,
-  "completed_old": 853
+  "new_remaining": 1048,
+  "old_remaining": 29773,
+  "completed_new": 371,
+  "completed_old": 214
 }
