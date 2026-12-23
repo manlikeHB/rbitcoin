@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 12571,
-  "old_index": 15865,
-  "old_name": "crates/rbitcoin-query/src/batch_parents.rs:59:9: replace <impl rbitcoin_consensus::block::PinParts for PinOuts>::parts -> Option<(u64, &[u8])> with None",
+  "new_skip": 12815,
+  "old_index": 16065,
+  "old_name": "crates/rbitcoin-query/src/batch_parents.rs:1190:5: replace ensure_checked_sorted -> Vec<u32> with vec![]",
   "new_cap_used": true,
-  "run_id": "50996397547",
+  "run_id": "51267223250",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 1048,
-  "old_remaining": 28677,
-  "completed_new": 0,
-  "completed_old": 1310
+  "new_remaining": 804,
+  "old_remaining": 29787,
+  "completed_new": 244,
+  "completed_old": 200
 }
