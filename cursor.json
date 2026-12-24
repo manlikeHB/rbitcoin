@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 13147,
-  "old_index": 16628,
-  "old_name": "crates/rbitcoin-query/src/connect.rs:1747:9: replace ShWritebehind::wait_published -> Option<u64> with Some(0)",
+  "old_index": 17435,
+  "old_name": "crates/rbitcoin-query/src/testutil.rs:20:5: replace tiny_query -> (TempDir, Query) with (Default::default(), Default::default())",
   "new_cap_used": true,
   "run_id": "51529631004",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 472,
-  "old_remaining": 29987,
-  "completed_new": 332,
-  "completed_old": 0
+  "old_remaining": 29180,
+  "completed_new": 0,
+  "completed_old": 807
 }
