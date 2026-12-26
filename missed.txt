@@ -6672,3 +6672,156 @@ MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:269:22: replace && wit
 MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:321:38: replace && with || in Inflight::finish_scripts in 2s build + 12s test
 MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:342:34: replace && with || in Inflight::finish_scripts in 2s build + 12s test
 MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:450:30: replace == with != in log_batch_fault in 2s build + 11s test
+# 51910949493 1 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-store/src/txstat.rs:468:24: replace match guard !b.is_empty() with true in TxStat::get_range in 101s build + 92s test
+MISSED   crates/rbitcoin-store/src/var_table.rs:65:21: replace || with && in exact_body_starts in 107s build + 93s test
+MISSED   crates/rbitcoin-store/src/var_table.rs:337:32: replace && with || in VarTable::write_body_blob_bulk in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/var_table.rs:337:27: replace >= with < in VarTable::write_body_blob_bulk in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/var_table.rs:337:60: replace == with != in VarTable::write_body_blob_bulk in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/var_table.rs:534:19: replace < with > in VarTable::prepare_sized in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:39:5: replace dirty -> &'static Mutex<HashMap<PathBuf, Dirty>> with Box::leak(Box::new(Mutex::new(HashMap::new()))) in 107s build + 94s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:39:5: replace dirty -> &'static Mutex<HashMap<PathBuf, Dirty>> with Box::leak(Box::new(Mutex::new(HashMap::from_iter([(Default::default(), Default::default())])))) in 0s build + 93s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:61:5: replace sync_begin -> SyncPoint with Default::default() in 0s build + 93s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:95:5: replace synced with () in 0s build + 93s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:104:44: replace >= with < in synced in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:111:26: replace && with || in synced in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:111:29: delete ! in synced in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:123:5: replace opened_leading with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:131:5: replace created_leading with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:140:5: replace header_on -> Option<u64> with None in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:140:5: replace header_on -> Option<u64> with Some(0) in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:140:5: replace header_on -> Option<u64> with Some(1) in 0s build + 93s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:150:5: replace opened_trailing with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:159:5: replace created_trailing with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:189:9: replace End::latest -> Option<u64> with None in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:189:9: replace End::latest -> Option<u64> with Some(0) in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:189:9: replace End::latest -> Option<u64> with Some(1) in 0s build + 93s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:196:9: replace End::cover with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:196:54: replace >= with < in End::cover in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:203:34: replace <= with > in End::cover in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:207:47: replace > with == in End::cover in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:207:47: replace > with < in End::cover in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:207:47: replace > with >= in End::cover in 0s build + 93s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:210:41: replace > with == in End::cover in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:210:41: replace > with < in End::cover in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:210:41: replace > with >= in End::cover in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:215:9: replace End::possible -> impl Iterator<Item = u64>+'_ with ::std::iter::empty() in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:215:9: replace End::possible -> impl Iterator<Item = u64>+'_ with ::std::iter::once(0) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:215:9: replace End::possible -> impl Iterator<Item = u64>+'_ with ::std::iter::once(1) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:224:9: replace End::fresh -> bool with true in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:224:9: replace End::fresh -> bool with false in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:239:9: replace Ends::version -> u64 with 0 in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:239:9: replace Ends::version -> u64 with 1 in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:239:19: replace += with -= in Ends::version in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:239:19: replace += with *= in Ends::version in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:244:9: replace Ends::side -> &mut HashMap<PathBuf, End> with Box::leak(Box::new(HashMap::new())) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:244:9: replace Ends::side -> &mut HashMap<PathBuf, End> with Box::leak(Box::new(HashMap::from_iter([(Default::default(), Default::default())]))) in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:251:9: replace Ends::opened with () in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:253:44: replace || with && in Ends::opened in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:262:9: replace Ends::created with () in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:274:9: replace Ends::written with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:285:5: replace ends -> &'static Mutex<Ends> with Box::leak(Box::new(Mutex::new(Default::default()))) in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:310:5: replace unsynced_in -> bool with true in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:310:5: replace unsynced_in -> bool with false in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:318:42: replace && with || in unsynced_in in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:318:37: replace < with == in unsynced_in in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:318:37: replace < with > in unsynced_in in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:318:37: replace < with <= in unsynced_in in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:318:47: replace > with == in unsynced_in in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:318:47: replace > with < in unsynced_in in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:318:47: replace > with >= in unsynced_in in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:350:9: replace Landing::landed with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:355:9: replace Landing::failed with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:361:9: replace <impl Drop for Landing>::drop with () in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:364:75: replace == with != in <impl Drop for Landing>::drop in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:367:28: replace += with -= in <impl Drop for Landing>::drop in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:367:28: replace += with *= in <impl Drop for Landing>::drop in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:374:29: replace != with == in <impl Drop for Landing>::drop in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:379:34: replace == with != in <impl Drop for Landing>::drop in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:387:5: replace note_pending -> u64 with 0 in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:387:5: replace note_pending -> u64 with 1 in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:391:20: replace += with -= in note_pending in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:391:20: replace += with *= in note_pending in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:407:5: replace write -> Landing with Default::default() in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:427:5: replace classify -> (Option<&'static str>, u64, Landing) with (None, 0, Default::default()) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:427:5: replace classify -> (Option<&'static str>, u64, Landing) with (None, 1, Default::default()) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:427:5: replace classify -> (Option<&'static str>, u64, Landing) with (Some(""), 0, Default::default()) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:427:5: replace classify -> (Option<&'static str>, u64, Landing) with (Some(""), 1, Default::default()) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:427:5: replace classify -> (Option<&'static str>, u64, Landing) with (Some("xyzzy"), 0, Default::default()) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:427:5: replace classify -> (Option<&'static str>, u64, Landing) with (Some("xyzzy"), 1, Default::default()) in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:434:12: replace == with != in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:452:24: delete ! in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:456:23: replace && with || in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:456:13: delete ! in classify in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:459:22: replace + with - in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:459:22: replace + with * in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:460:26: replace == with != in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:486:13: replace || with && in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:485:26: delete ! in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:487:16: replace <= with > in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:492:13: replace && with || in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:492:16: delete ! in classify in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:502:13: replace && with || in classify in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:501:13: replace && with || in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:505:44: replace && with || in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:505:31: replace && with || in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:505:19: delete ! in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:505:34: delete ! in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:505:51: replace <= with > in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:509:19: delete ! in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:512:13: replace && with || in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:511:35: replace != with == in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:511:26: replace / with % in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:511:26: replace / with * in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:511:43: replace - with + in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:511:43: replace - with / in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:512:16: delete ! in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:520:22: replace >= with < in classify in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:522:21: replace && with || in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:522:34: replace <= with > in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:528:8: delete ! in classify in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:538:5: replace in_place_class -> &'static str with "" in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:538:5: replace in_place_class -> &'static str with "xyzzy" in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:31: replace == with != in in_place_class in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:22: replace / with % in in_place_class in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:22: replace / with * in in_place_class in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:53: replace / with % in in_place_class in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:53: replace / with * in in_place_class in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:48: replace - with + in in_place_class in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:48: replace - with / in in_place_class in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:42: replace + with - in in_place_class in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:540:42: replace + with * in in_place_class in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:550:5: replace store_table -> bool with true in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:550:5: replace store_table -> bool with false in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:557:9: replace || with && in store_table in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:556:9: replace || with && in store_table in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:562:5: replace in_store -> bool with true in 0s build + 90s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:562:5: replace in_store -> bool with false in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:564:9: replace || with && in in_store in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:578:5: replace symbolication_count -> u64 with 0 in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:578:5: replace symbolication_count -> u64 with 1 in 0s build + 91s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:584:5: replace stack_fingerprint -> Option<u64> with None in 0s build + 92s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:584:5: replace stack_fingerprint -> Option<u64> with Some(0) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:584:5: replace stack_fingerprint -> Option<u64> with Some(1) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:591:14: replace <= with > in stack_fingerprint in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::new() in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::from_iter([HashSet::new()]) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::new(HashSet::new()) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::from(HashSet::new()) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::from_iter([HashSet::from_iter([String::new()])]) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::new(HashSet::from_iter([String::new()])) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::from(HashSet::from_iter([String::new()])) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::from_iter([HashSet::from_iter(["xyzzy".into()])]) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::new(HashSet::from_iter(["xyzzy".into()])) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:607:5: replace logged_stacks -> std::sync::MutexGuard<'static, HashSet<String>> with MutexGuard::from(HashSet::from_iter(["xyzzy".into()])) in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:616:5: replace log with () in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:619:60: delete ! in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:631:42: replace || with && in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:631:52: replace == with != in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:657:43: replace + with - in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:657:43: replace + with * in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:663:50: replace && with || in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:663:21: delete ! in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:663:53: delete ! in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:671:41: replace || with && in log in 0s build + 7s test
+MISSED   crates/rbitcoin-store/src/write_probe.rs:717:5: replace write_entry with () in 0s build + 7s test
