@@ -1,14 +1,14 @@
 {
   "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
   "new_skip": 13496,
-  "old_index": 18591,
-  "old_name": "crates/rbitcoin-query/src/confirm_run/scripts.rs:488:13: replace drive_script_waves_with::<impl Drop for ClearPublisher>::drop with ()",
+  "old_index": 19729,
+  "old_name": "crates/rbitcoin-rpc/src/methods/mempool.rs:735:42: replace / with % in push_mantissa_digit",
   "new_cap_used": true,
   "run_id": "51910949493",
   "new_len": 13619,
   "old_len": 29987,
   "new_remaining": 123,
-  "old_remaining": 29987,
-  "completed_new": 218,
-  "completed_old": 0
+  "old_remaining": 28849,
+  "completed_new": 0,
+  "completed_old": 1138
 }
