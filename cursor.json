@@ -1,14 +1,14 @@
 {
-  "new_base": "fcdeba47fdb70dd72c4c809d7f385f473978f3b6",
-  "new_skip": 13496,
-  "old_index": 19729,
-  "old_name": "crates/rbitcoin-rpc/src/methods/mempool.rs:735:42: replace / with % in push_mantissa_digit",
-  "new_cap_used": true,
-  "run_id": "51910949493",
+  "new_base": "f7b6fc16214941ed9adb7a05a87a26f57f3267af",
+  "new_skip": 0,
+  "old_index": 20693,
+  "old_name": "crates/rbitcoin-store/src/array_table.rs:1167:66: replace * with / in ArrayTable::append_fd",
+  "new_cap_used": false,
+  "run_id": "52069863466",
   "new_len": 13619,
   "old_len": 29987,
-  "new_remaining": 123,
-  "old_remaining": 28849,
-  "completed_new": 0,
-  "completed_old": 1138
+  "new_remaining": 0,
+  "old_remaining": 29023,
+  "completed_new": 123,
+  "completed_old": 964
 }
