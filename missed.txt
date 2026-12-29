@@ -7384,3 +7384,84 @@ MISSED   crates/rbitcoin-store/src/bulk_io.rs:745:40: replace + with * in pwrite
 MISSED   crates/rbitcoin-store/src/bulk_io.rs:746:14: replace < with == in pwrite_one in 3s build + 9s test
 MISSED   crates/rbitcoin-store/src/bulk_io.rs:746:14: replace < with > in pwrite_one in 3s build + 9s test
 MISSED   crates/rbitcoin-store/src/bulk_io.rs:746:14: replace < with <= in pwrite_one in 3s build + 9s test
+# 52475013241 1 f7b6fc16214941ed9adb7a05a87a26f57f3267af
+MISSED   crates/rbitcoin-store/src/chain.rs:37:43: replace % with / in bit_on in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:64:9: replace ConfirmedTable::l2_resident_bytes -> u64 with 0 in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:64:9: replace ConfirmedTable::l2_resident_bytes -> u64 with 1 in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:235:23: replace || with && in StrongTxTable::open_chunked in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:310:30: replace / with % in StrongTxTable::store_byte in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:310:30: replace / with * in StrongTxTable::store_byte in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/chain.rs:311:33: replace * with / in StrongTxTable::store_byte in 12s build + 94s test
+MISSED   crates/rbitcoin-store/src/chain.rs:311:28: replace % with / in StrongTxTable::store_byte in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/chain.rs:312:66: replace | with ^ in StrongTxTable::store_byte in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:312:43: replace & with | in StrongTxTable::store_byte in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:312:43: replace & with ^ in StrongTxTable::store_byte in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:312:45: delete ! in StrongTxTable::store_byte in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/chain.rs:312:55: replace << with >> in StrongTxTable::store_byte in 14s build + 94s test
+MISSED   crates/rbitcoin-store/src/chain.rs:312:86: replace << with >> in StrongTxTable::store_byte in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:346:72: replace + with * in StrongTxTable::get_bit in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:346:57: replace / with % in StrongTxTable::get_bit in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:477:68: replace + with - in StrongTxTable::strong_bits in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:477:68: replace + with * in StrongTxTable::strong_bits in 12s build + 94s test
+MISSED   crates/rbitcoin-store/src/chain.rs:477:53: replace / with % in StrongTxTable::strong_bits in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/chain.rs:477:53: replace / with * in StrongTxTable::strong_bits in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/chain.rs:477:48: replace - with + in StrongTxTable::strong_bits in 14s build + 94s test
+MISSED   crates/rbitcoin-store/src/chain.rs:477:48: replace - with / in StrongTxTable::strong_bits in 12s build + 94s test
+MISSED   crates/rbitcoin-store/src/chain.rs:513:78: replace + with * in StrongTxTable::count_ones_bits in 104s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:513:63: replace / with % in StrongTxTable::count_ones_bits in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/chain.rs:513:58: replace - with + in StrongTxTable::count_ones_bits in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:513:58: replace - with / in StrongTxTable::count_ones_bits in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:530:40: replace - with + in StrongTxTable::read_bit_bytes in 12s build + 92s test
+MISSED   crates/rbitcoin-store/src/chain.rs:531:37: replace - with + in StrongTxTable::read_bit_bytes in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/chain.rs:531:37: replace - with / in StrongTxTable::read_bit_bytes in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/chain.rs:532:61: replace + with * in StrongTxTable::read_bit_bytes in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:532:57: replace / with % in StrongTxTable::read_bit_bytes in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:532:57: replace / with * in StrongTxTable::read_bit_bytes in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/chain.rs:722:9: replace HeaderTxsTable::l2_resident_bytes -> u64 with 0 in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:722:9: replace HeaderTxsTable::l2_resident_bytes -> u64 with 1 in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:792:34: replace - with + in HeaderTxsTable::put_lists_batch in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:792:34: replace - with / in HeaderTxsTable::put_lists_batch in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:856:33: replace && with || in HeaderTxsTable::fd_pair in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:973:9: replace HeaderTxsTable::write_lock_held -> bool with true in 15s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:1079:36: replace && with || in class_c_pause::wait_until_entered in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/chain.rs:1079:39: delete ! in class_c_pause::wait_until_entered in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:95:51: replace | with & in replay_and_drop in 113s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:95:51: replace | with ^ in replay_and_drop in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:121:70: replace || with && in stem_path in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:121:39: replace || with && in stem_path in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:149:13: replace || with && in select in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:209:26: replace + with * in StemView::read in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:212:33: replace + with * in StemView::read in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:213:19: replace < with == in StemView::read in 14s build + 94s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:213:19: replace < with > in StemView::read in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:213:19: replace < with <= in StemView::read in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:214:25: replace - with + in StemView::read in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:214:49: replace - with + in StemView::read in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:215:49: replace - with + in StemView::read in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:215:69: replace - with + in StemView::read in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:250:46: replace || with && in decode_plan in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:250:23: replace || with && in decode_plan in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:250:19: replace < with == in decode_plan in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:250:19: replace < with <= in decode_plan in 11s build + 92s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:257:36: replace + with * in decode_plan in 11s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:261:37: replace || with && in decode_plan in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:261:27: replace || with && in decode_plan in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:261:42: replace > with == in decode_plan in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:261:42: replace > with >= in decode_plan in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:362:12: replace < with == in pread_exact in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:362:12: replace < with <= in pread_exact in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:365:47: delete - in pread_exact in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:379:12: replace < with == in pwrite_exact in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:379:12: replace < with <= in pwrite_exact in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:382:47: delete - in pwrite_exact in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:397:75: delete - in sync_data in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:411:25: replace match guard !parent.as_os_str().is_empty() with true in kept_side in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:417:18: replace < with <= in parse_catk in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:422:65: replace || with && in parse_catk in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:422:53: replace || with && in parse_catk in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:422:43: replace || with && in parse_catk in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:443:49: replace > with < in select_kept in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:474:20: replace < with == in sealed_page0 in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:474:20: replace < with <= in sealed_page0 in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:474:32: replace + with - in sealed_page0 in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/class_a_legacy.rs:486:9: replace && with || in sealed_page0 in 3s build + 7s test
