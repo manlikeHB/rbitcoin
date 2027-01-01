@@ -1,14 +1,14 @@
 {
   "new_base": "f7b6fc16214941ed9adb7a05a87a26f57f3267af",
   "new_skip": 0,
-  "old_index": 35189,
-  "old_name": "crates/rbitcoin-store/src/point_table.rs:31:5: replace put_spend_on_create -> Result<(), StoreError> with Ok(())",
+  "old_index": 35844,
+  "old_name": "crates/rbitcoin-store/src/scripthash.rs:3271:9: replace ScriptHashTable::unlink_write_home -> Result<(), StoreError> with Ok(())",
   "new_cap_used": false,
   "run_id": "53108315466",
   "new_len": 0,
   "old_len": 43606,
   "new_remaining": 0,
-  "old_remaining": 43190,
+  "old_remaining": 42951,
   "completed_new": 0,
-  "completed_old": 416
+  "completed_old": 655
 }
